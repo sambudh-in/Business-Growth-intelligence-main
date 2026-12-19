@@ -142,13 +142,13 @@ streamlit run app.py
 
 ## 12. Author
 
-**Prince Yadav**
+**Sambudh Prakash**
 
 BBA – Finance and International Business
 
 Christ University
 
-GitHub: https://github.com/princesw3409-web
+
 
 ---
 
